@@ -1,1 +1,1 @@
-This wiki is collaborator-only if you experience any issues (e.g.: spelling mistake, or incorrect command) please create an issue :heart: 
+If you see any issues (e.g.: spelling mistake, or incorrect command) please create an issue :heart:
